@@ -1,0 +1,73 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# CMake generated files
+CMakeCache.txt
+CMakeCache.txt.prev
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CMakeScripts/
+compile_commands.json
+CMakeConfigureLog.yaml
+cmake.check_cache
+.cmake/
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+.ninja_log
+
+# Qt generated files
+*_autogen/
+**/autogen/
+moc_*.cpp
+moc_*.cpp.d
+moc_predefs.h
+mocs_compilation.cpp
+ui_*.h
+qrc_*.cpp
+*.qmlc
+*.jsc
+
+# Compiled files
+*.o
+*.obj
+*.lo
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.app
+a.out
+
+# Project executable
+SemProject
+
+# Qt Creator
+*.user
+*.user.*
+*.autosave
+qtcsettings.cmake
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Test / coverage output
+Testing/
+CTestTestfile.cmake
+*.gcda
+*.gcno
+*.gcov
+coverage/
